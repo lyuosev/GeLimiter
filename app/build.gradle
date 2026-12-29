@@ -1,0 +1,23 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'app.geelimiter'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'app.geelimiter'
+        minSdk 26
+        targetSdk 30
+        versionCode 20002
+        versionName '2.0.2'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+}
